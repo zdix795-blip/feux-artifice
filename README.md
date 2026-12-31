@@ -36,7 +36,7 @@ Un seul choix dans le menu, rien à poser : pendant plus de 2 minutes, tout le c
 ## CRÉDITS
 - Script et modèles 3D des feux, de la boîte et de la télécommande : kiki et zdix
 - Sons des feux (Freesound, libres de droits, CC0) : Rudmer_Rotteveel, j1987, LukaCafuka, 16FThumaF
-- Musique de l'événement : tirée de la vidéo « FiveM Script - Spawnable Attractions » de RTX DEV
+- Musique : TheFatRat - Rise Up (https://www.youtube.com/watch?v=j-2DGYNXRx0)
 
 # English
 Real fireworks in GTA 6, wherever and whenever you want.
@@ -56,4 +56,4 @@ Controls: F8 opens KIKI MENU, then Fireworks. E (or D-pad right) to place, then 
 
 Install: VISE 1.1.0 or newer and KIKI MENU V3 (required, separate download) are needed. Copy the "mods" and "scripts" folders into the VODKA folder, fully restart the game, press F8.
 
-Credits: script and 3D models by kiki and zdix. Firework sounds (Freesound, CC0) by Rudmer_Rotteveel, j1987, LukaCafuka, 16FThumaF. Event music: from the video "FiveM Script - Spawnable Attractions" by RTX DEV.
+Credits: script and 3D models by kiki and zdix. Firework sounds (Freesound, CC0) by Rudmer_Rotteveel, j1987, LukaCafuka, 16FThumaF. Event music: TheFatRat - Rise Up (https://www.youtube.com/watch?v=j-2DGYNXRx0).
